@@ -1,4 +1,4 @@
-# HKO Radar Worker
+# HKO Radar Worker by Codex
 
 A small Cloudflare Worker that shows Hong Kong Observatory radar images for three ranges on one page:
 
