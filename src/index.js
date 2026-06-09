@@ -160,6 +160,40 @@ const PAGE = `<!doctype html>
         aspect-ratio: 1 / 1;
       }
     }
+
+    @media (max-width: 1024px) {
+      main {
+        padding-bottom: 150px;
+      }
+
+      .controls {
+        position: fixed;
+        right: 0;
+        bottom: 0;
+        left: 0;
+        z-index: 10;
+        width: 100%;
+        margin: 0;
+        padding: 14px 14px calc(14px + env(safe-area-inset-bottom));
+        background: rgb(244 246 248 / 96%);
+        border-top: 1px solid #d8dee6;
+        box-shadow: 0 -2px 8px rgb(15 23 42 / 12%);
+      }
+
+      .controls input[type="range"] {
+        display: block;
+        width: min(600px, 100%);
+        margin: 0 auto;
+      }
+
+      .buttons {
+        margin-top: 12px;
+      }
+
+      .status {
+        margin-top: 8px;
+      }
+    }
   </style>
 </head>
 <body>
